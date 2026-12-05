@@ -41,7 +41,7 @@ npm run check:release
 
 `tests/fixtures/skadi-gamedata.json`은 KR 원본 테이블에서 스카디의 필수 필드만 추출한 고정 입력입니다. 테스트 실행 때 현재 generated 데이터로 입력을 재구성하지 않습니다. `tests/operators/__snapshots__/skadi.test.ts.snap`은 현재 승인된 스카디의 메타데이터 및 재료 ID/수량 기준점입니다.
 
-데이터 생성 로직이나 generated 데이터를 바꾼 후 먼저 테스트를 실행하세요.
+중국 서버 데이터를 업데이트할 때는 먼저 `npm run prepare:cn-update`로 수동 입력을 검토합니다. 데이터 생성 로직이나 generated 데이터를 바꾼 후 아래 순서로 테스트하세요. 출시 이벤트 매핑을 수정했다면 `generate:operator-release-info`를 먼저 실행합니다. [오퍼레이터 데이터 생성 가이드](operator-data-generation.md)
 
 ```bash
 npm run generate:operators

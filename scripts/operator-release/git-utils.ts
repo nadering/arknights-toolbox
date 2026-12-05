@@ -1,4 +1,21 @@
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
+import path from "node:path";
+
+const createRepositoryArgs = (repositoryPath: string) => {
+  return ["--git-dir", path.join(repositoryPath, ".git")];
+};
+
+export const isGitAncestor = (repositoryPath: string, commit: string) => {
+  const result = spawnSync("git", [
+    ...createRepositoryArgs(repositoryPath),
+    "merge-base",
+    "--is-ancestor",
+    commit,
+    "HEAD",
+  ]);
+
+  return result.status === 0;
+};
 
 /**
  * 특정 파일의 변경 commit을 오래된 순서부터 가져옵니다.
@@ -9,26 +26,31 @@ import { execFileSync } from "node:child_process";
 export const getCommitHashesByFilePath = (
   repositoryPath: string,
   filePath: string,
+  afterCommit?: string,
 ) => {
   const output = execFileSync(
     "git",
-    ["log", "--reverse", "--format=%H", "--", filePath],
-    {
-      cwd: repositoryPath,
-    },
-  ).toString();
+    [
+      ...createRepositoryArgs(repositoryPath),
+      "log",
+      "--reverse",
+      "--format=%H",
+      ...(afterCommit ? [`${afterCommit}..HEAD`] : []),
+      "--",
+      filePath,
+    ],
+    { encoding: "utf8" },
+  );
 
-  return output.trim().split("\n").filter(Boolean);
+  return output.trim().split(/\r?\n/).filter(Boolean);
 };
 
 export const getCommitDate = (repositoryPath: string, commitHash: string) => {
   const output = execFileSync(
     "git",
-    ["show", "-s", "--format=%cI", commitHash],
-    {
-      cwd: repositoryPath,
-    },
-  ).toString();
+    [...createRepositoryArgs(repositoryPath), "show", "-s", "--format=%cI", commitHash],
+    { encoding: "utf8" },
+  );
 
   return output.trim();
 };
@@ -44,10 +66,11 @@ export const readFileAtCommit = (
   filePath: string,
 ) => {
   try {
-    return execFileSync("git", ["show", `${commitHash}:${filePath}`], {
-      cwd: repositoryPath,
-      maxBuffer: 1024 * 1024 * 100,
-    }).toString();
+    return execFileSync(
+      "git",
+      [...createRepositoryArgs(repositoryPath), "show", `${commitHash}:${filePath}`],
+      { encoding: "utf8", maxBuffer: 1024 * 1024 * 100 },
+    );
   } catch {
     return null;
   }

@@ -21,6 +21,7 @@
     "scan:operator-release": "tsx scripts/operator-release/scan-release-candidates.ts",
     "scan:cn-operator-release": "tsx scripts/operator-release/scan-cn-release-candidates.ts",
     "create:operator-release-event-draft": "tsx scripts/operator-release/create-operator-release-event-draft.ts",
+    "prepare:cn-update": "tsx scripts/operator-release/prepare-cn-update.ts",
     "generate:operator-release-info": "tsx scripts/operator-release/generate-operator-release-info.ts",
     "generate:operators": "tsx scripts/operator-generator/generate-operators.ts"
   },

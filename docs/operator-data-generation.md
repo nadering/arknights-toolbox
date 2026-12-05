@@ -20,14 +20,32 @@
 
 ## 실행 순서
 
-게임 데이터 저장소부터 최신화합니다.
+`.env.local`의 `ARKNIGHTS_GAMEDATA_PATH`는 KR 게임 데이터 저장소, `ARKNIGHTS_CN_GAMEDATA_PATH`는 CN 게임 데이터 저장소의 루트를 가리킵니다. 경로가 맞는지 `npm run check:gamedata`와 `npm run check:cn-gamedata`로 확인할 수 있습니다. 게임 데이터 저장소를 먼저 최신화합니다.
 
 ```bash
 git -C <ARKNIGHTS_GAMEDATA_PATH> pull
 git -C <ARKNIGHTS_CN_GAMEDATA_PATH> pull
 ```
 
-그 다음 아래 순서로 실행합니다.
+### 중국 서버 미래시 업데이트
+
+`npm run prepare:cn-update`를 실행하면 [operator-cn-update-report.md](../src/data/operator/generated/operator-cn-update-report.md)가 생깁니다. 직전에 생성된 앱 데이터와 현재 게임 데이터를 비교하므로 `generate:operators`보다 먼저 실행합니다.
+
+- `operator-override.ts`에 추가하거나 갱신할 항목을 중국어 원문과 함께 보여줍니다. `preferSkillIndexes`에는 1·2·3스킬을 각각 `0`·`1`·`2`로 적습니다. `preferModules`에는 모듈 타입과 목표 레벨을 적습니다. 기존 override의 번역, 별명, 추천값은 초안에 포함됩니다.
+- 신규 오퍼레이터가 처음부터 가진 모듈과 기존 오퍼레이터에 추가된 CN 모듈을 모두 보여줍니다. 이미 생성 데이터에 있는 CN 전용 모듈도 번역이 비어 있으면 검토 목록에 나옵니다.
+- 최근 반영된 CN 이벤트의 시작일을 기준으로 미등록 이벤트를 보여줍니다. 그보다 앞선 이벤트는 아직 출시 이벤트가 지정되지 않은 오퍼레이터 후보가 연결된 경우 표시합니다. 같은 커밋이나 모집 배너에서 찾은 후보는 최종 등록 전에 확인합니다.
+- 새 이벤트나 오퍼레이터가 저장된 CN 스캔 결과에 없으면 Git 이력을 추가로 확인합니다. Git 이력을 생략하려면 `npm run prepare:cn-update -- --cached-history`를 실행합니다. 이 경우 이벤트와 모듈 목록은 최신 테이블에서 읽고, 이벤트 매핑에는 저장된 출시 후보를 사용합니다.
+
+보고서의 초안을 검토해 `manual/operator-override.ts`와 `manual/operator-release-events.ts`에 반영한 뒤 실행합니다.
+
+```bash
+npm run generate:operator-release-info
+npm run generate:operators
+```
+
+### 출시 후보 및 이벤트 초안 개별 생성
+
+글로벌·CN 출시 후보 파일과 이벤트 초안을 갱신할 때는 아래 명령을 사용합니다.
 
 ```bash
 npm run scan:operator-release
@@ -93,15 +111,14 @@ src/data/operator/generated/operator-cn-release-candidate-report.md
 사용 파일:
 
 ```txt
-operator-release-candidates.generated.ts
 operator-cn-release-candidates.generated.ts
 ```
 
 동작:
 
 ```txt
-scan 결과를 모아서 operatorReleaseEventList에 넣을 수 있는 초안을 만듭니다.
-특정 이벤트에 대한 설명과, 해당 이벤트에 어떤 오퍼레이터가 출시되었는지를 예상하여 생성됩니다.
+CN scan 결과로 operatorReleaseEventList에 넣을 이벤트 초안을 만듭니다.
+이벤트 후보와 함께 출시된 오퍼레이터 ID를 추정합니다.
 ```
 
 결과물:
@@ -124,8 +141,8 @@ src/data/operator/manual/operator-override.ts
 하는 일:
 
 ```txt
-operator-release-events.draft.generated.ts를 보고 operatorReleaseEventList를 직접 수정합니다.
-신규 오퍼레이터의 번역명, 추천 스킬, 추천 모듈, growthType이 필요하면 operatorOverrideList도 직접 수정합니다.
+CN 업데이트 검토 보고서 또는 이벤트 초안을 보고 operatorReleaseEventList를 직접 수정합니다.
+신규 오퍼레이터의 번역명, 별명, 추천 스킬, 추천 모듈, growthType이 필요하면 operatorOverrideList도 직접 수정합니다.
 ```
 
 주의할 점:
@@ -211,3 +228,5 @@ operator-generation-report.md
 - Missing Release Info
 - Added Future Modules
 ```
+
+`extract:operator-overrides`는 기존 레거시 오퍼레이터 데이터의 번역과 추천 설정을 옮길 때 사용하는 추출 명령입니다. CN 업데이트 검토에는 `prepare:cn-update`를 사용합니다.

@@ -18,7 +18,11 @@ npm install
 # 개발 환경으로 실행
 npm run dev
 ```
-- GitHub 저장소 클론 후 `src/data/operator`에서 클래스 별 오퍼레이터 데이터를, `src/data/material`에서 재료 종류를 확인할 수 있습니다.
+- `src/data/operator`에서 오퍼레이터 데이터를, `src/data/material`에서 재료 종류를 확인할 수 있습니다.
+
+## 오퍼레이터 데이터 업데이트
+
+KR·CN 게임 데이터를 갱신하고 `npm run prepare:cn-update`로 중국 서버의 신규 오퍼레이터, 모듈, 이벤트와 수동 설정 초안을 확인합니다. 경로 설정과 최종 데이터 생성 순서는 [오퍼레이터 데이터 생성 가이드](docs/operator-data-generation.md)를 참고하세요.
 
 ## 재료
 - `material.ts` 재료 클래스
@@ -32,7 +36,7 @@ npm run dev
 - `headhunting.ts` 헤드헌팅 재료
 - `others.ts` 기타 재료 (순금, 구매증명서 등)
 
-## 오퍼레이터 및 오퍼레이터 추가 방법
+## 레거시 오퍼레이터 데이터 추가 방법
 - 모든 오퍼레이터는 [JavaScript의 Object 타입](https://ko.javascript.info/object)으로 만들어져 있습니다.
 - 원하는 클래스의 파일에서 하단의 작성 예시를 참고해 오퍼레이터를 추가한 후 (레어도 및 ID 내림차순을 추천), 파일 최하단의 오퍼레이터 리스트 중 추가한 오퍼레이터의 레어도와 일치하는 곳에 추가하면 됩니다.
 - 데이터를 추가 후, GitHub 저장소에 Pull Request 해주시면 확인 후 반영하겠습니다.
@@ -41,7 +45,7 @@ npm run dev
 ## 오퍼레이터 데이터 제작소 (Deprecated)
 - [노션 링크](https://balsam-column-ee9.notion.site/Arknights-Toolbox-13d2f32df8da80a0b30bf1e8063d2fc5)를 참고해주세요.
 
-## 오퍼레이터 데이터 작성 예시
+## 레거시 오퍼레이터 데이터 작성 예시
 ```TypeScript
 // src/data/operator/guard.ts
 

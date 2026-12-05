@@ -3,7 +3,8 @@ import { OperatorReleaseEvent } from "./operator-release-types";
 /**
  * 이벤트 및 오퍼레이터 매핑 정보 (출시순 내림차순 정렬)
  *
- * generated/operator-release-events.draft.generated.ts 파일을 참고하여,
+ * CN 업데이트는 npm run prepare:cn-update로 만든 검토 보고서를 참고합니다.
+ * generated/operator-release-events.draft.generated.ts를 참고해도 됩니다.
  * 아래 내용을 직접 수정해야 합니다.
  */
 export const operatorReleaseEventList: OperatorReleaseEvent[] = [

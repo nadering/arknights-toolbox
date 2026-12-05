@@ -333,20 +333,21 @@ const isReleaseLikeActivity = (activity: CnAddedActivityInfo) => {
 
 const scanCnOperatorReleaseCandidates = (
   cnRepositoryPath: string,
-  globalRepositoryPath: string,
   latestCnActivityTable: ActivityTable,
   latestGlobalActivityTable: ActivityTable,
   globalOperatorRecord: Record<string, CharacterInfo>,
+  afterCommit?: string,
 ) => {
   const commitHashes = getCommitHashesByFilePath(
     cnRepositoryPath,
     CN_CHARACTER_TABLE_PATH,
+    afterCommit,
   );
 
   const candidates: CnReleaseCandidate[] = [];
 
   commitHashes.forEach((commitHash, index) => {
-    const previousCommitHash = commitHashes[index - 1] ?? null;
+    const previousCommitHash = commitHashes[index - 1] ?? afterCommit ?? null;
 
     const previousCnCharacterTable = parseJsonOrNull<CharacterTable>(
       previousCommitHash === null
@@ -466,16 +467,18 @@ const scanCnUnmappedReleaseActivities = (
   latestCnActivityTable: ActivityTable,
   latestGlobalActivityTable: ActivityTable,
   mappedActivityIds: Set<string>,
+  afterCommit?: string,
 ) => {
   const commitHashes = getCommitHashesByFilePath(
     cnRepositoryPath,
     CN_ACTIVITY_TABLE_PATH,
+    afterCommit,
   );
 
   const candidates: CnReleaseCandidate[] = [];
 
   commitHashes.forEach((commitHash, index) => {
-    const previousCommitHash = commitHashes[index - 1] ?? null;
+    const previousCommitHash = commitHashes[index - 1] ?? afterCommit ?? null;
 
     const previousCnActivityTable = parseJsonOrNull<ActivityTable>(
       previousCommitHash === null
@@ -545,9 +548,10 @@ const scanCnUnmappedReleaseActivities = (
   return candidates;
 };
 
-const scanCnReleaseCandidates = (
+export const scanCnReleaseCandidates = (
   cnRepositoryPath: string,
   globalRepositoryPath: string,
+  afterCommit?: string,
 ) => {
   const latestGlobalCharacterTable = readLatestJsonFile<CharacterTable>(
     globalRepositoryPath,
@@ -568,10 +572,10 @@ const scanCnReleaseCandidates = (
 
   const operatorCandidates = scanCnOperatorReleaseCandidates(
     cnRepositoryPath,
-    globalRepositoryPath,
     latestCnActivityTable,
     latestGlobalActivityTable,
     globalOperatorRecord,
+    afterCommit,
   );
 
   const mappedActivityIds = new Set(
@@ -587,6 +591,7 @@ const scanCnReleaseCandidates = (
     latestCnActivityTable,
     latestGlobalActivityTable,
     mappedActivityIds,
+    afterCommit,
   );
 
   return [...operatorCandidates, ...unmappedReleaseActivityCandidates].sort(
@@ -804,4 +809,6 @@ const main = () => {
   console.log(`생성 완료: ${CN_RELEASE_CANDIDATE_REPORT_OUTPUT_PATH}`);
 };
 
-main();
+if (require.main === module) {
+  main();
+}
