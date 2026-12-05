@@ -195,6 +195,845 @@ export type GeneratedOperator = {
  */
 export const generatedOperatorList: GeneratedOperator[] = [
   {
+    id: "char_4152_morphs",
+
+    name: "모피어스",
+
+    imageFilename: "morpheus",
+
+    class: "Caster",
+    rarity: 6,
+
+    growthType: "normal",
+    server: "future",
+    releaseInfo: {
+      eventId: "act56side",
+      eventName: "별님은 잠들기 싫어",
+      category: "side_story",
+      order: 116,
+    },
+
+    eliteMaterials: {
+      "0": [],
+      "1": [
+        {
+          material: LMD,
+          count: 30000,
+        },
+        {
+          material: casterChip,
+          count: 5,
+        },
+        {
+          material: sugar,
+          count: 9,
+        },
+        {
+          material: device,
+          count: 3,
+        },
+      ],
+      "2": [
+        {
+          material: LMD,
+          count: 180000,
+        },
+        {
+          material: casterDualchip,
+          count: 4,
+        },
+        {
+          material: polymerizationPreparation,
+          count: 4,
+        },
+        {
+          material: transmutedSaltAgglomerate,
+          count: 6,
+        },
+      ],
+    },
+
+    skillList: [
+      "높이 떠오른 별무리",
+      "고요한 자명종",
+      "끝없는 단꿈",
+    ],
+    preferSkillIndexes: [
+      2,
+    ],
+    skillUpgradeMaterials: {
+      common: {
+        "2": [
+          {
+            material: skillSummary1,
+            count: 5,
+          },
+        ],
+        "3": [
+          {
+            material: skillSummary1,
+            count: 5,
+          },
+          {
+            material: orironShard,
+            count: 5,
+          },
+          {
+            material: sugarSubstitute,
+            count: 4,
+          },
+        ],
+        "4": [
+          {
+            material: skillSummary2,
+            count: 8,
+          },
+          {
+            material: polyketon,
+            count: 4,
+          },
+        ],
+        "5": [
+          {
+            material: skillSummary2,
+            count: 8,
+          },
+          {
+            material: device,
+            count: 3,
+          },
+          {
+            material: polyester,
+            count: 3,
+          },
+        ],
+        "6": [
+          {
+            material: skillSummary2,
+            count: 8,
+          },
+          {
+            material: incandescentAlloy,
+            count: 6,
+          },
+        ],
+        "7": [
+          {
+            material: skillSummary3,
+            count: 8,
+          },
+          {
+            material: polyesterPack,
+            count: 5,
+          },
+          {
+            material: pseudocondensationNucleus,
+            count: 4,
+          },
+        ],
+      },
+      "높이 떠오른 별무리": {
+        "8": [
+          {
+            material: skillSummary3,
+            count: 8,
+          },
+          {
+            material: crystallineCircuit,
+            count: 4,
+          },
+          {
+            material: orirockCluster,
+            count: 4,
+          },
+        ],
+        "9": [
+          {
+            material: skillSummary3,
+            count: 12,
+          },
+          {
+            material: ketonColloid,
+            count: 4,
+          },
+          {
+            material: liquefiedEtherAggregate,
+            count: 8,
+          },
+        ],
+        "10": [
+          {
+            material: skillSummary3,
+            count: 15,
+          },
+          {
+            material: nucleicCrystalSinter,
+            count: 6,
+          },
+          {
+            material: ketonColloid,
+            count: 2,
+          },
+        ],
+      },
+      "고요한 자명종": {
+        "8": [
+          {
+            material: skillSummary3,
+            count: 8,
+          },
+          {
+            material: transmutedSaltAgglomerate,
+            count: 4,
+          },
+          {
+            material: incandescentAlloy,
+            count: 8,
+          },
+        ],
+        "9": [
+          {
+            material: skillSummary3,
+            count: 12,
+          },
+          {
+            material: cyclicenePrefab,
+            count: 4,
+          },
+          {
+            material: solidifiedFiberBoard,
+            count: 8,
+          },
+        ],
+        "10": [
+          {
+            material: skillSummary3,
+            count: 15,
+          },
+          {
+            material: crystallineElectronicUnit,
+            count: 6,
+          },
+          {
+            material: cyclicenePrefab,
+            count: 1,
+          },
+        ],
+      },
+      "끝없는 단꿈": {
+        "8": [
+          {
+            material: skillSummary3,
+            count: 8,
+          },
+          {
+            material: orironBlock,
+            count: 4,
+          },
+          {
+            material: polyesterPack,
+            count: 4,
+          },
+        ],
+        "9": [
+          {
+            material: skillSummary3,
+            count: 12,
+          },
+          {
+            material: refinedSolvent,
+            count: 4,
+          },
+          {
+            material: chiralRefractor,
+            count: 9,
+          },
+        ],
+        "10": [
+          {
+            material: skillSummary3,
+            count: 15,
+          },
+          {
+            material: biphasicEnantiomorphicMedium,
+            count: 6,
+          },
+          {
+            material: refinedSolvent,
+            count: 1,
+          },
+        ],
+      },
+    },
+
+    moduleList: [
+      {
+        type: "SOC-X",
+        name: "속삭이는 시간",
+        charEquipOrder: 1,
+        server: "future",
+      },
+    ],
+    preferModules: [
+      {
+        type: "SOC-X",
+        level: 3,
+      },
+    ],
+    moduleMaterials: {
+      "SOC-X": {
+        "1": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: crystallineElectronicUnit,
+            count: 2,
+          },
+          {
+            material: LMD,
+            count: 80000,
+          },
+        ],
+        "2": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: dataSupplementStick,
+            count: 60,
+          },
+          {
+            material: biphasicEnantiomorphicMedium,
+            count: 3,
+          },
+          {
+            material: LMD,
+            count: 100000,
+          },
+        ],
+        "3": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: dataSupplementInstrument,
+            count: 20,
+          },
+          {
+            material: polymerizationPreparation,
+            count: 4,
+          },
+          {
+            material: LMD,
+            count: 120000,
+          },
+        ],
+      },
+    },
+  },
+  {
+    id: "char_4240_roland",
+
+    name: "롤랑",
+
+    imageFilename: "roland",
+
+    class: "Sniper",
+    rarity: 5,
+
+    growthType: "normal",
+    server: "future",
+    releaseInfo: {
+      eventId: "act56side",
+      eventName: "별님은 잠들기 싫어",
+      category: "side_story",
+      order: 116,
+    },
+
+    eliteMaterials: {
+      "0": [],
+      "1": [
+        {
+          material: LMD,
+          count: 20000,
+        },
+        {
+          material: sniperChip,
+          count: 4,
+        },
+        {
+          material: polyketon,
+          count: 4,
+        },
+        {
+          material: oriron,
+          count: 3,
+        },
+      ],
+      "2": [
+        {
+          material: LMD,
+          count: 120000,
+        },
+        {
+          material: sniperDualchip,
+          count: 3,
+        },
+        {
+          material: orirockConcentration,
+          count: 10,
+        },
+        {
+          material: transmutedSalt,
+          count: 8,
+        },
+      ],
+    },
+
+    skillList: [
+      "마음이 향하는 곳",
+      "끝없는 여정",
+    ],
+    skillUpgradeMaterials: {
+      common: {
+        "2": [
+          {
+            material: skillSummary1,
+            count: 4,
+          },
+        ],
+        "3": [
+          {
+            material: skillSummary1,
+            count: 4,
+          },
+          {
+            material: orirock,
+            count: 10,
+          },
+        ],
+        "4": [
+          {
+            material: skillSummary2,
+            count: 6,
+          },
+          {
+            material: sugar,
+            count: 3,
+          },
+        ],
+        "5": [
+          {
+            material: skillSummary2,
+            count: 6,
+          },
+          {
+            material: polyester,
+            count: 5,
+          },
+        ],
+        "6": [
+          {
+            material: skillSummary2,
+            count: 6,
+          },
+          {
+            material: fuscousFiber,
+            count: 3,
+          },
+        ],
+        "7": [
+          {
+            material: skillSummary3,
+            count: 6,
+          },
+          {
+            material: coagulatingGel,
+            count: 3,
+          },
+          {
+            material: crystallineComponent,
+            count: 2,
+          },
+        ],
+      },
+      "마음이 향하는 곳": {
+        "8": [
+          {
+            material: skillSummary3,
+            count: 5,
+          },
+          {
+            material: refinedSolvent,
+            count: 3,
+          },
+          {
+            material: orirockCluster,
+            count: 5,
+          },
+        ],
+        "9": [
+          {
+            material: skillSummary3,
+            count: 6,
+          },
+          {
+            material: ketonColloid,
+            count: 3,
+          },
+          {
+            material: liquefiedEtherAggregate,
+            count: 5,
+          },
+        ],
+        "10": [
+          {
+            material: skillSummary3,
+            count: 10,
+          },
+          {
+            material: nucleicCrystalSinter,
+            count: 4,
+          },
+          {
+            material: orirockConcentration,
+            count: 2,
+          },
+        ],
+      },
+      "끝없는 여정": {
+        "8": [
+          {
+            material: skillSummary3,
+            count: 5,
+          },
+          {
+            material: cuttingFluidSolution,
+            count: 3,
+          },
+          {
+            material: incandescentAlloy,
+            count: 4,
+          },
+        ],
+        "9": [
+          {
+            material: skillSummary3,
+            count: 6,
+          },
+          {
+            material: cyclicenePrefab,
+            count: 3,
+          },
+          {
+            material: solidifiedFiberBoard,
+            count: 5,
+          },
+        ],
+        "10": [
+          {
+            material: skillSummary3,
+            count: 10,
+          },
+          {
+            material: crystallineElectronicUnit,
+            count: 4,
+          },
+          {
+            material: crystallineCircuit,
+            count: 1,
+          },
+        ],
+      },
+    },
+
+    moduleList: [],
+    moduleMaterials: null,
+  },
+  {
+    id: "char_4241_renatu",
+
+    name: "리네이처",
+
+    imageFilename: "renature",
+
+    class: "Medic",
+    rarity: 5,
+
+    growthType: "normal",
+    server: "future",
+    releaseInfo: {
+      eventId: "act56side",
+      eventName: "별님은 잠들기 싫어",
+      category: "side_story",
+      order: 116,
+    },
+
+    eliteMaterials: {
+      "0": [],
+      "1": [
+        {
+          material: LMD,
+          count: 20000,
+        },
+        {
+          material: medicChip,
+          count: 4,
+        },
+        {
+          material: device,
+          count: 3,
+        },
+        {
+          material: polyketon,
+          count: 2,
+        },
+      ],
+      "2": [
+        {
+          material: LMD,
+          count: 120000,
+        },
+        {
+          material: medicDualchip,
+          count: 3,
+        },
+        {
+          material: incandescentAlloyBlock,
+          count: 8,
+        },
+        {
+          material: semiSyntheticSolvent,
+          count: 10,
+        },
+      ],
+    },
+
+    skillList: [
+      "비접촉 구조",
+      "표지 재포획법",
+    ],
+    skillUpgradeMaterials: {
+      common: {
+        "2": [
+          {
+            material: skillSummary1,
+            count: 4,
+          },
+        ],
+        "3": [
+          {
+            material: skillSummary1,
+            count: 4,
+          },
+          {
+            material: sugarSubstitute,
+            count: 7,
+          },
+        ],
+        "4": [
+          {
+            material: skillSummary2,
+            count: 6,
+          },
+          {
+            material: polyester,
+            count: 3,
+          },
+        ],
+        "5": [
+          {
+            material: skillSummary2,
+            count: 6,
+          },
+          {
+            material: oriron,
+            count: 4,
+          },
+        ],
+        "6": [
+          {
+            material: skillSummary2,
+            count: 6,
+          },
+          {
+            material: orironCluster,
+            count: 4,
+          },
+        ],
+        "7": [
+          {
+            material: skillSummary3,
+            count: 6,
+          },
+          {
+            material: pseudocondensationNucleus,
+            count: 3,
+          },
+          {
+            material: aketon,
+            count: 2,
+          },
+        ],
+      },
+      "비접촉 구조": {
+        "8": [
+          {
+            material: skillSummary3,
+            count: 5,
+          },
+          {
+            material: polymerizedGel,
+            count: 3,
+          },
+          {
+            material: polyesterPack,
+            count: 5,
+          },
+        ],
+        "9": [
+          {
+            material: skillSummary3,
+            count: 6,
+          },
+          {
+            material: refinedSolvent,
+            count: 3,
+          },
+          {
+            material: chiralRefractor,
+            count: 6,
+          },
+        ],
+        "10": [
+          {
+            material: skillSummary3,
+            count: 10,
+          },
+          {
+            material: biphasicEnantiomorphicMedium,
+            count: 4,
+          },
+          {
+            material: transmutedSaltAgglomerate,
+            count: 1,
+          },
+        ],
+      },
+      "표지 재포획법": {
+        "8": [
+          {
+            material: skillSummary3,
+            count: 5,
+          },
+          {
+            material: energyConcentratingPowerUnit,
+            count: 3,
+          },
+          {
+            material: transmutedSalt,
+            count: 2,
+          },
+        ],
+        "9": [
+          {
+            material: skillSummary3,
+            count: 6,
+          },
+          {
+            material: cuttingFluidSolution,
+            count: 3,
+          },
+          {
+            material: orirockConcentration,
+            count: 7,
+          },
+        ],
+        "10": [
+          {
+            material: skillSummary3,
+            count: 10,
+          },
+          {
+            material: polymerizationPreparation,
+            count: 4,
+          },
+          {
+            material: orironBlock,
+            count: 4,
+          },
+        ],
+      },
+    },
+
+    moduleList: [
+      {
+        type: "INC-X",
+        name: "'리뉴얼 오픈'",
+        charEquipOrder: 1,
+        server: "future",
+      },
+    ],
+    moduleMaterials: {
+      "INC-X": {
+        "1": [
+          {
+            material: moduleDataBlock,
+            count: 2,
+          },
+          {
+            material: solidifiedFiberBoard,
+            count: 3,
+          },
+          {
+            material: LMD,
+            count: 40000,
+          },
+        ],
+        "2": [
+          {
+            material: moduleDataBlock,
+            count: 2,
+          },
+          {
+            material: dataSupplementStick,
+            count: 20,
+          },
+          {
+            material: polymerizedGel,
+            count: 4,
+          },
+          {
+            material: LMD,
+            count: 50000,
+          },
+        ],
+        "3": [
+          {
+            material: moduleDataBlock,
+            count: 2,
+          },
+          {
+            material: dataSupplementInstrument,
+            count: 8,
+          },
+          {
+            material: chiralRefractor,
+            count: 5,
+          },
+          {
+            material: LMD,
+            count: 60000,
+          },
+        ],
+      },
+    },
+  },
+  {
     id: "char_4169_caledo",
 
     name: "칼레이도",
@@ -19932,6 +20771,12 @@ export const generatedOperatorList: GeneratedOperator[] = [
 
     moduleList: [
       {
+        type: "DEA-X",
+        name: "승산",
+        charEquipOrder: 1,
+        server: "future",
+      },
+      {
         type: "DEA-Y",
         name: "'탄창과 색유리 창'",
         charEquipOrder: 2,
@@ -19989,6 +20834,58 @@ export const generatedOperatorList: GeneratedOperator[] = [
           },
           {
             material: polymerizationPreparation,
+            count: 4,
+          },
+          {
+            material: LMD,
+            count: 120000,
+          },
+        ],
+      },
+      "DEA-X": {
+        "1": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: polymerizationPreparation,
+            count: 2,
+          },
+          {
+            material: LMD,
+            count: 80000,
+          },
+        ],
+        "2": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: dataSupplementStick,
+            count: 60,
+          },
+          {
+            material: nucleicCrystalSinter,
+            count: 3,
+          },
+          {
+            material: LMD,
+            count: 100000,
+          },
+        ],
+        "3": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: dataSupplementInstrument,
+            count: 20,
+          },
+          {
+            material: crystallineElectronicUnit,
             count: 4,
           },
           {
@@ -24475,6 +25372,12 @@ export const generatedOperatorList: GeneratedOperator[] = [
         charEquipOrder: 1,
         server: "global",
       },
+      {
+        type: "ALC-Y",
+        name: "'거리감'",
+        charEquipOrder: 2,
+        server: "future",
+      },
     ],
     moduleMaterials: {
       "ALC-X": {
@@ -24521,6 +25424,58 @@ export const generatedOperatorList: GeneratedOperator[] = [
           },
           {
             material: nucleicCrystalSinter,
+            count: 4,
+          },
+          {
+            material: LMD,
+            count: 120000,
+          },
+        ],
+      },
+      "ALC-Y": {
+        "1": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: nucleicCrystalSinter,
+            count: 2,
+          },
+          {
+            material: LMD,
+            count: 80000,
+          },
+        ],
+        "2": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: dataSupplementStick,
+            count: 60,
+          },
+          {
+            material: crystallineElectronicUnit,
+            count: 3,
+          },
+          {
+            material: LMD,
+            count: 100000,
+          },
+        ],
+        "3": [
+          {
+            material: moduleDataBlock,
+            count: 4,
+          },
+          {
+            material: dataSupplementInstrument,
+            count: 20,
+          },
+          {
+            material: biphasicEnantiomorphicMedium,
             count: 4,
           },
           {

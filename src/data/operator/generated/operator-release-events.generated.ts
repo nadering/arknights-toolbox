@@ -39,6 +39,21 @@ export type GeneratedLatestOperatorReleaseEvent = {
  */
 export const generatedOperatorReleaseEventList: readonly GeneratedOperatorReleaseEvent[] = [
   {
+    "id": "act56side",
+    "name": "별님은 잠들기 싫어",
+    "category": "side_story",
+    "server": "future",
+    "source": "cn_git_history",
+    "order": 116,
+    "startTime": 1796166000,
+    "startDate": "2026-12-02",
+    "operatorIds": [
+      "char_4241_renatu",
+      "char_4240_roland",
+      "char_4152_morphs"
+    ]
+  },
+  {
     "id": "act55side",
     "name": "시간이여, 앞으로!",
     "category": "side_story",
@@ -1766,13 +1781,13 @@ export const generatedOperatorReleaseEventList: readonly GeneratedOperatorReleas
  */
 export const latestOperatorReleaseEventByServer: Record<Server, GeneratedLatestOperatorReleaseEvent> = {
   "future": {
-    "id": "act55side",
-    "name": "시간이여, 앞으로!",
+    "id": "act56side",
+    "name": "별님은 잠들기 싫어",
     "server": "future",
     "serverLabel": "중국 서버",
-    "order": 115,
-    "startTime": 1793487600,
-    "startDate": "2026-11-01"
+    "order": 116,
+    "startTime": 1796166000,
+    "startDate": "2026-12-02"
   },
   "global": {
     "id": "act50side",

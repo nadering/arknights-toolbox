@@ -38,6 +38,9 @@ git -C <ARKNIGHTS_CN_GAMEDATA_PATH> pull
 
 보고서의 초안을 검토해 `manual/operator-override.ts`와 `manual/operator-release-events.ts`에 반영한 뒤 실행합니다.
 
+`prepare:cn-update`는 기존 생성 데이터를 기준으로 신규 항목을 찾으니 `generate:operators`보다 먼저 실행하세요.
+생성된 operator-cn-update-report.md를 보고 수동 입력을 반영한 뒤, `generate:operator-release-info` → `generate:operators` 순서로 실행하면 됩니다.
+
 ```bash
 npm run generate:operator-release-info
 npm run generate:operators

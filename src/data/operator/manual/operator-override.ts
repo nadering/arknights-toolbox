@@ -333,6 +333,9 @@ export const operatorOverrideList: OperatorOverride[] = [
     legacyId: 354,
     nicknameList: ["쏜별"],
     preferSkillIndexes: [0, 1, 2],
+    translatedModuleNames: {
+      "ALC-Y": "'거리감'",
+    },
   },
   {
     charId: "char_1040_blaze2",
@@ -1607,6 +1610,21 @@ export const operatorOverrideList: OperatorOverride[] = [
     preferSkillIndexes: [1],
   },
   {
+    charId: "char_4152_morphs",
+    nicknameList: [],
+    translatedName: "모피어스",
+    preferSkillIndexes: [2],
+    preferModules: [{ type: "SOC-X", level: 3 }],
+    translatedSkillNames: {
+      skchr_morphs_1: "높이 떠오른 별무리",
+      skchr_morphs_2: "고요한 자명종",
+      skchr_morphs_3: "끝없는 단꿈",
+    },
+    translatedModuleNames: {
+      "SOC-X": "속삭이는 시간",
+    },
+  },
+  {
     charId: "char_4155_talr",
     legacyId: 348,
   },
@@ -1778,6 +1796,9 @@ export const operatorOverrideList: OperatorOverride[] = [
         level: 3,
       },
     ],
+    translatedModuleNames: {
+      "DEA-X": "승산",
+    },
   },
   {
     charId: "char_4194_rmixer",
@@ -2114,6 +2135,30 @@ export const operatorOverrideList: OperatorOverride[] = [
     },
     translatedModuleNames: {
       "BEA-X": "런치 컨트롤",
+    },
+  },
+  {
+    charId: "char_4240_roland",
+    nicknameList: [],
+    translatedName: "롤랑",
+    preferSkillIndexes: [],
+    translatedSkillNames: {
+      skchr_roland_1: "마음이 향하는 곳",
+      skchr_roland_2: "끝없는 여정",
+    },
+  },
+  {
+    charId: "char_4241_renatu",
+    nicknameList: [],
+    translatedName: "리네이처",
+    preferSkillIndexes: [],
+    preferModules: [],
+    translatedSkillNames: {
+      skchr_renatu_1: "비접촉 구조",
+      skchr_renatu_2: "표지 재포획법",
+    },
+    translatedModuleNames: {
+      "INC-X": "'리뉴얼 오픈'",
     },
   },
   {

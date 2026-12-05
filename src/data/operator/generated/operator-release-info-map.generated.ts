@@ -29,6 +29,24 @@ export type GeneratedReleaseOperatorInfo = {
  * 직접 수정하지 말고 `npm run generate:operator-release-info`로 재생성하세요.
  */
 export const operatorReleaseInfoByCharId: Record<string, GeneratedOperatorReleaseInfo> = {
+  "char_4152_morphs": {
+    "eventId": "act56side",
+    "eventName": "별님은 잠들기 싫어",
+    "category": "side_story",
+    "order": 116
+  },
+  "char_4240_roland": {
+    "eventId": "act56side",
+    "eventName": "별님은 잠들기 싫어",
+    "category": "side_story",
+    "order": 116
+  },
+  "char_4241_renatu": {
+    "eventId": "act56side",
+    "eventName": "별님은 잠들기 싫어",
+    "category": "side_story",
+    "order": 116
+  },
   "char_4169_caledo": {
     "eventId": "act55side",
     "eventName": "시간이여, 앞으로!",

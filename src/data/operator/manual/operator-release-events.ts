@@ -9,6 +9,14 @@ import { OperatorReleaseEvent } from "./operator-release-types";
  */
 export const operatorReleaseEventList: OperatorReleaseEvent[] = [
   {
+    id: "act56side",
+    name: "별님은 잠들기 싫어",
+    category: "side_story",
+    server: "future",
+    source: "cn_git_history",
+    operatorIds: ["char_4241_renatu", "char_4240_roland", "char_4152_morphs"],
+  },
+  {
     id: "act55side",
     name: "시간이여, 앞으로!",
     category: "side_story",
