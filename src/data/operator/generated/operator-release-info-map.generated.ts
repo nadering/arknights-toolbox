@@ -157,13 +157,13 @@ export const operatorReleaseInfoByCharId: Record<string, GeneratedOperatorReleas
   },
   "char_4229_aphris": {
     "eventId": "act21mini",
-    "eventName": "정글의 병폐",
+    "eventName": "밀림의 화근",
     "category": "mini_event",
     "order": 110
   },
   "char_4234_pedro": {
     "eventId": "act21mini",
-    "eventName": "정글의 병폐",
+    "eventName": "밀림의 화근",
     "category": "mini_event",
     "order": 110
   },

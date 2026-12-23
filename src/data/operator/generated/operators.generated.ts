@@ -5951,10 +5951,10 @@ export const generatedOperatorList: GeneratedOperator[] = [
     rarity: 6,
 
     growthType: "normal",
-    server: "future",
+    server: "global",
     releaseInfo: {
       eventId: "act21mini",
-      eventName: "정글의 병폐",
+      eventName: "밀림의 화근",
       category: "mini_event",
       order: 110,
     },
@@ -6001,7 +6001,7 @@ export const generatedOperatorList: GeneratedOperator[] = [
 
     skillList: [
       "연속 투영",
-      "임계 순폭",
+      "임계 폭발",
       "혼돈의 본질",
     ],
     preferSkillIndexes: [
@@ -6122,7 +6122,7 @@ export const generatedOperatorList: GeneratedOperator[] = [
           },
         ],
       },
-      "임계 순폭": {
+      "임계 폭발": {
         "8": [
           {
             material: skillSummary3,
@@ -6215,9 +6215,9 @@ export const generatedOperatorList: GeneratedOperator[] = [
     moduleList: [
       {
         type: "BLA-Y",
-        name: "제3상태",
+        name: "제3위상",
         charEquipOrder: 2,
-        server: "future",
+        server: "global",
       },
     ],
     preferModules: [
@@ -6293,10 +6293,10 @@ export const generatedOperatorList: GeneratedOperator[] = [
     rarity: 5,
 
     growthType: "normal",
-    server: "future",
+    server: "global",
     releaseInfo: {
       eventId: "act21mini",
-      eventName: "정글의 병폐",
+      eventName: "밀림의 화근",
       category: "mini_event",
       order: 110,
     },
@@ -24059,7 +24059,7 @@ export const generatedOperatorList: GeneratedOperator[] = [
         type: "PRI-Y",
         name: "소통 도우미",
         charEquipOrder: 2,
-        server: "future",
+        server: "global",
       },
     ],
     preferModules: [
@@ -53967,9 +53967,9 @@ export const generatedOperatorList: GeneratedOperator[] = [
       },
       {
         type: "INC-Y",
-        name: "'자신만의 안식처'",
+        name: "'나만의 작은 공간'",
         charEquipOrder: 2,
-        server: "future",
+        server: "global",
       },
     ],
     preferModules: [
@@ -111045,7 +111045,7 @@ export const generatedOperatorList: GeneratedOperator[] = [
     moduleList: [
       {
         type: "SOL-Y",
-        name: "외근용 개인 보급 팩",
+        name: "외근용 개인 보급팩",
         charEquipOrder: 2,
         server: "global",
       },

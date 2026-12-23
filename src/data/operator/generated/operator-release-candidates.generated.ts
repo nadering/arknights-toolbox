@@ -7,6 +7,60 @@ import { OperatorReleaseCandidate } from "../../../../scripts/operator-release/r
  */
 export const operatorReleaseCandidateList: OperatorReleaseCandidate[] = [
   {
+    "commitHash": "da44d1a7b4e7acdfa1dfa7c341edd41fe5cda2a6",
+    "commitDate": "2026-12-17T06:45:36+00:00",
+    "addedOperatorList": [
+      {
+        "charId": "char_4234_pedro",
+        "name": "페드로",
+        "profession": "SUPPORT"
+      },
+      {
+        "charId": "char_4229_aphris",
+        "name": "아프리사",
+        "profession": "CASTER"
+      }
+    ],
+    "addedActivityList": [
+      {
+        "id": "act21mini",
+        "name": "밀림의 화근",
+        "type": "MINISTORY",
+        "firstSeenType": "MINISTORY",
+        "displayType": "MINISTORY",
+        "isReplicate": false
+      },
+      {
+        "id": "act9switch",
+        "name": "우정은 마법 콜라보 이벤트",
+        "type": "SWITCH_ONLY",
+        "firstSeenType": "SWITCH_ONLY",
+        "displayType": "NONE",
+        "isReplicate": false
+      }
+    ],
+    "addedGachaList": [
+      {
+        "id": "NORM_KR_42_0_8",
+        "name": ""
+      },
+      {
+        "id": "SINGLE_KR_43_0_1",
+        "name": ""
+      },
+      {
+        "id": "DOUBLE_KR_43_0_2",
+        "name": ""
+      }
+    ],
+    "confidence": "high",
+    "reasons": [
+      "2 operator(s) added",
+      "2 activity(s) added in same commit",
+      "3 gacha(s) added in same commit"
+    ]
+  },
+  {
     "commitHash": "270115d3ef5dc0e97530bedc168eb3ddb3d14bc6",
     "commitDate": "2026-11-16T08:38:38+00:00",
     "addedOperatorList": [

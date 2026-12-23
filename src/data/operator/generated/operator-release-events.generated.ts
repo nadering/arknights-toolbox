@@ -133,13 +133,13 @@ export const generatedOperatorReleaseEventList: readonly GeneratedOperatorReleas
   },
   {
     "id": "act21mini",
-    "name": "정글의 병폐",
+    "name": "밀림의 화근",
     "category": "mini_event",
-    "server": "future",
+    "server": "global",
     "source": "cn_git_history",
     "order": 110,
-    "startTime": 1783638000,
-    "startDate": "2026-07-10",
+    "startTime": 1797472800,
+    "startDate": "2026-12-17",
     "operatorIds": [
       "char_4234_pedro",
       "char_4229_aphris"
@@ -1790,12 +1790,12 @@ export const latestOperatorReleaseEventByServer: Record<Server, GeneratedLatestO
     "startDate": "2026-12-02"
   },
   "global": {
-    "id": "act50side",
-    "name": "포영을 뚫는 창뢰",
+    "id": "act21mini",
+    "name": "밀림의 화근",
     "server": "global",
     "serverLabel": "글로벌 서버",
-    "order": 109,
-    "startTime": 1794812400,
-    "startDate": "2026-11-16"
+    "order": 110,
+    "startTime": 1797472800,
+    "startDate": "2026-12-17"
   }
 };
